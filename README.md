@@ -10,7 +10,6 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Backend-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![LangGraph](https://img.shields.io/badge/LangGraph-Multi--Agent-1C3C3C)](https://www.langchain.com/langgraph)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
-[![License](https://img.shields.io/badge/License-MIT-lightgrey.svg)](LICENSE)
 
 [Features](#-key-features) • [Architecture](#%EF%B8%8F-architecture) • [Quick Start](#-quick-start) • [Example Queries](#-example-queries-to-try) • [Tech Stack](#%EF%B8%8F-tech-stack)
 
@@ -128,17 +127,12 @@ eo-synth adapts its methodology to the remote sensing domain implied by the quer
 - [ ] Persist dossier history and enable comparison across queries
 - [ ] CI pipeline for automated testing of agent nodes
 
-*(Adjust this section to reflect your actual plans — remove if not applicable.)*
 
 ---
 
 ## 🤝 Contributing
 
 Contributions, issues, and feature requests are welcome. Feel free to check the [issues page](https://github.com/Jamessshhh/eo-synth/issues) or open a pull request.
-
-## 📄 License
-
-This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details. *(Add a `LICENSE` file to the repo if one doesn't exist yet.)*
 
 ---
 
