@@ -1,0 +1,9 @@
+fastapi==0.111.0
+uvicorn==0.30.1
+pydantic==2.7.4
+langchain-groq==0.1.5
+langgraph==0.0.69
+python-dotenv==1.0.1
+pystac-client==0.8.2
+requests==2.32.3
+geopy==2.4.1
