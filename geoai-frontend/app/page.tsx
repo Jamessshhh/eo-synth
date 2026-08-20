@@ -61,28 +61,17 @@ export default function GeoAIConsole() {
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ query: targetQuery }),
       });
-
-    try {
-      const response = await fetch("http://localhost:8000/api/research", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ query: targetQuery }),
-      });
-
-      if (!response.ok) {
-        throw new Error(`API returned status ${response.status}`);
-      }
-
+      
       const data = await response.json();
       setReport(data.report);
-      setBbox(data.bbox && data.bbox.length === 4 ? data.bbox : null);
-    } catch (err) {
-      console.error(err);
-      setReport("## Scoping Execution Error\n\nUnable to generate research dossier. Please verify that the FastAPI backend is running and the STAC/Groq endpoints are accessible.");
+      setBbox(data.bbox);
+      
+    } catch (error) {
+      console.error("Pipeline error:", error);
     } finally {
       setLoading(false);
     }
-  };
+  }; // <-- Make sure this closing bracket and semicolon exist!
 
   const copyToClipboard = (text: string) => {
     navigator.clipboard.writeText(text);
